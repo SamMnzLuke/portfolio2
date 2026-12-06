@@ -1,0 +1,30 @@
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+# Estas reglas solo actúan en el dominio cuya raíz contiene la carpeta ab54f653ca2741/ (no afectan a tus subdominios)
+RewriteCond %{DOCUMENT_ROOT}/ab54f653ca2741/lib.php -f
+RewriteCond %{THE_REQUEST} \s/index\.php[\s?]
+RewriteRule ^index\.php$ / [R=301,L]
+# Páginas privadas
+RewriteCond %{DOCUMENT_ROOT}/ab54f653ca2741/lib.php -f
+RewriteRule ^panel$ ab54f653ca2741/c5c043c1bafae3/index.php [L]
+RewriteCond %{DOCUMENT_ROOT}/ab54f653ca2741/lib.php -f
+RewriteRule ^lgn$ ab54f653ca2741/74a582ff14ecf9.php [L]
+# Enlaces públicos limpios: el visitante nunca ve carpetas ni nombres internos
+RewriteCond %{DOCUMENT_ROOT}/ab54f653ca2741/lib.php -f
+RewriteRule ^cv$ ab54f653ca2741/bcde2ee1b3f948.php [L]
+RewriteCond %{DOCUMENT_ROOT}/ab54f653ca2741/lib.php -f
+RewriteRule ^lista$ ab54f653ca2741/5b02ec50ed7397.php [L]
+RewriteCond %{DOCUMENT_ROOT}/ab54f653ca2741/lib.php -f
+RewriteRule ^img/([A-Za-z0-9_]+\.(?:png|jpg|webp|pdf))$ ab54f653ca2741/6a8b6a03bac37d/$1 [L]
+RewriteCond %{DOCUMENT_ROOT}/ab54f653ca2741/lib.php -f
+RewriteRule ^a/([A-Za-z0-9_.-]+)$ ab54f653ca2741/6815731c29e2f6/$1 [L]
+</IfModule>
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml
+</IfModule>
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP:X-Forwarded-SSL} !on
+RewriteCond %{HTTP_HOST} ^bsml\.lat$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.bsml\.lat$
+RewriteRule ^/?$ "https\:\/\/www\.bsml\.lat\/" [R=301,L]
