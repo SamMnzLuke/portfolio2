@@ -1,0 +1,101 @@
+[
+    {
+        "id": "b00000000001",
+        "kind": "work",
+        "role": "Web Design, App Dev, Data Engineer",
+        "org": "Softtek México",
+        "location": "Toreo",
+        "start": "2023-05",
+        "end": "2026-07",
+        "description": "Consultor Externo en sector Financiero en las distintas regiones de MX. & PE.\r\n\r\nRealizando desde Pruebas de No Afectación (QA), Calidad de los Datos, Implementación de Reglas de Calidad, Aprovisionador de Procesos de Ingesta, uso de Metodologías Ágiles, proceso de Ingestión y Transmisión de los Datos.\r\n\r\nademás de un buen manejo en el diseño, desarrollo e implementación de Aplicaciones Web.\r\n\r\nProyectos de datos para el sector financiero, asignado a BBVA México y BBVA Perú. Stack: AWS S3, ADA Console, DataX, Datio, Scala, Python, SQL y Control-M.",
+        "order": 0
+    },
+    {
+        "id": "b00000000002",
+        "kind": "education",
+        "role": "Ingeniería en Sistemas Computacionales",
+        "org": "UTC Plantel Toluca",
+        "location": "Hermenegildo Galeana, Toluca, Edomex.",
+        "start": "2019",
+        "end": "2022",
+        "description": "Lic. en Ingeniería de Sistemas Computacionales",
+        "order": 8
+    },
+    {
+        "id": "e3442965877c",
+        "kind": "work",
+        "role": "Diseño y Desarrollo Web | Administrativo",
+        "org": "Sistema Administrativo de Educación Básica",
+        "location": "Av. José Má. Morelos y P. 1017, Barrio de la Merced, C.P. 50070, Toluca de Lerdo, Méx.",
+        "start": "2021-08",
+        "end": "2022-10",
+        "description": "Diseño, Desarrollo e Implementación de un Sitio Web en la Delegación Administrativa del Subsistema de Educación Básica.\r\n\r\nActividades Adminiatractivas para el Sector Educativo.",
+        "order": 7
+    },
+    {
+        "id": "1ddbede2a87d",
+        "kind": "work",
+        "role": "Data Engineer - Aprovisionador No Host",
+        "org": "BBVA Mx. | Aprovisionador NO HOST | Fábrica de Ingestas",
+        "location": "BBAV Parques Polanco | Av. Gral. Mariano Escobedo 303, Col. Polanco",
+        "start": "2023-05",
+        "end": "2024-12",
+        "description": "Generación de Transmisiones de Información de los diferentes orígenes Internos y Externos (Salesforces, GCP, APX, Túkan, Launchpad, Distribuidos, etc). hacia la Plataforma Datio.\r\n\r\nCoordinación de Actividades entre los orígenes y Fábrica para la Ingesta correcta de la Información, Facilitando la interacción con los usuarios y nuestro equipo de Fábrica.\r\n\r\nDesarrollo de Componentes en la plataforma DataX, así como Templates dentro de la Herramienta Launchpad, uso de Herramientas como SandBox(Jupyter Hub) para análisis de Insumos de Datos en Ambientes Previos DEV.",
+        "order": 6
+    },
+    {
+        "id": "fdc86e10f9b2",
+        "kind": "work",
+        "role": "Calidad Plus | Data Engineer",
+        "org": "BBVA Perú -Single Data Model",
+        "location": "Home Office",
+        "start": "2025-01",
+        "end": "2025-03",
+        "description": "Implantantación de Reglas de Calidad a transmisiones de Ingestas, procesamientos en Hammurabi, Scala, Scaffolders y procesos Kirby, hacia distintas transmisiones Globales y Locales.",
+        "order": 5
+    },
+    {
+        "id": "bfebd0503acb",
+        "kind": "work",
+        "role": "Quality Assurance (QA) | Data Engineer",
+        "org": "BBVA Perú",
+        "location": "Home Office",
+        "start": "2025-04",
+        "end": "2025-06",
+        "description": "Revisiones de tickets DQA para la certificación de transmisiones previas a pase Productivo, asegurando la calidad de dichas transferencias GLO y LOC - Ingestas de Hammurabi, Scala, Scaffolders, Kirby.",
+        "order": 4
+    },
+    {
+        "id": "ca407b302a0a",
+        "kind": "work",
+        "role": "Data Engineer | Batch A. & F.",
+        "org": "BBVA Mx. | Batch Application and Finance",
+        "location": "BBVA Parques Polanco | Av. Gral. Mariano Escobedo 303, Col. Polanco",
+        "start": "2025-07",
+        "end": "2025-09",
+        "description": "Pruebas de no Afectación en Ada Console (AWS) y DataX ( Proceso de QA para la certificación y Aprobación de Funcionalidades y Requerimientos tanto  del Equipo SCRUM, como del Usuario Final).",
+        "order": 3
+    },
+    {
+        "id": "5679b05f1ac0",
+        "kind": "work",
+        "role": "Data Engineer | Data Insurance",
+        "org": "BBVA Mx. | DHE Data Insurance",
+        "location": "BBVA Parques Polanco | Av. Gral. Mariano Escobedo 303, Col. Polanco",
+        "start": "2025-07",
+        "end": "2026-03",
+        "description": "Pruebas de no Afectación en Ada Console (AWS) y DataX ( Proceso de QA para la certificación y Aprobación de Funcionalidades y Requerimientos tanto  del Equipo SCRUM, como del Usuario Final).",
+        "order": 2
+    },
+    {
+        "id": "aea2d5a99bd2",
+        "kind": "work",
+        "role": "Data Engineer | DHE ALPHA O. E.",
+        "org": "BBVA Mx. | ALPHA Operational Enterprice",
+        "location": "BBVA Parques Polanco | Av. Gral. Mariano Escobedo 303, Col. Polanco",
+        "start": "2026-03",
+        "end": "2026-05",
+        "description": "Casos de uso en ADA Console (AWS), desde orígenes HOST hacia diferentes transmisiones Locales(LOC) - Globales (GLO), así cómo Homologación de Información de rutas LOC- para uso hacia Holding (GLO), preparación de Insumos en rutas Máster para los Equipos SCRUM | Usuario Final.",
+        "order": 1
+    }
+]

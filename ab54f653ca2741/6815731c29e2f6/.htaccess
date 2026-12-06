@@ -1,0 +1,4 @@
+<IfModule mod_headers.c>
+# Los archivos se piden con ?v=<fecha>, así que pueden cachearse un año
+Header set Cache-Control "public, max-age=31536000, immutable"
+</IfModule>

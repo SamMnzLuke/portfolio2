@@ -1,0 +1,49 @@
+{
+    "bio": "Consultor Externo en sector Financiero en distintas Regiones(Mx & Pe).\r\n\r\nAsignado en el Sector Financiero, realizando desde Pruebas de No Afectación, Calidad de Datos, Implementación de Reglas de Calidad, Aprovisionador de Procesos de Ingestas, usando Metodología Ágil,\r\nProcesos de Ingestión y Transmisión de Datos, manejo en Desarrollo de\r\nAplicaciones y Diseño Web.",
+    "skills": [
+        {
+            "group": "Plataforma de datos",
+            "items": [
+                "AWS S3",
+                "ADA Console",
+                "DataX",
+                "Datio"
+            ]
+        },
+        {
+            "group": "Lenguajes",
+            "items": [
+                "Scala",
+                "Python",
+                "SQL"
+            ]
+        },
+        {
+            "group": "Orquestación",
+            "items": [
+                "Control-M"
+            ]
+        },
+        {
+            "group": "Idiomas",
+            "items": [
+                "Inglés B1",
+                "Francés A2"
+            ]
+        }
+    ],
+    "chapters": [
+        {
+            "title": "Qué hago",
+            "text": "Diseño, Construyo y Mantengo procesos de datos para entidades financieras."
+        },
+        {
+            "title": "Cómo trabajo",
+            "text": "En mi trayectoria he Desarrollado, Verificando y Mantuve Procesos de Ingestas."
+        },
+        {
+            "title": "Qué busco",
+            "text": "Seguir creciendo Profesionalmente y Personalmente, aportando de mi Experiencia."
+        }
+    ]
+}

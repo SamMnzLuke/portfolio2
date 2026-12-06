@@ -1,0 +1,14 @@
+{
+    "name": "Brandon Sam Méndez Lucas",
+    "header_name": "Brandon Méndez",
+    "footer_name": "Sam Méndez",
+    "headline": "Data Engineer; Freelancer; Web Designer; QA Engineer; Computer Systems Engineer; Data Scientist; Data Analyst; App Developer",
+    "subheadline": "Data Engineer en CDMX y desde Toluca. Trabajé con AWS, Scala y Python para que los datos de BBVA México y Perú lleguen completos, a tiempo y listos para usarse.\r\n\r\nConstruí Pipelines de Datos hacía el Sector Financiero.",
+    "highlights": [
+        "Ingesta y almacenamiento en AWS S3",
+        "Transformación con Scala y Python",
+        "Orquestación con Control-M"
+    ],
+    "cta_label": "Ver proyectos",
+    "cta_href": "#projects"
+}
